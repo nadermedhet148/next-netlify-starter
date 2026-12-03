@@ -1,4 +1,5 @@
 import Head from 'next/head'
+import Script from 'next/script'
 import Header from '@components/Header'
 import Footer from '@components/Footer'
 
@@ -18,6 +19,14 @@ export default function Home() {
       </main>
 
       <Footer />
+
+      <Script id="agentic-widget-config" strategy="afterInteractive">
+        {`window.AgenticWidget = { widgetId: "01a1ee80-1a7e-7490-9ea8-a953a3665218" };`}
+      </Script>
+      <Script
+        src="https://agentic-widget.int.dev.unifonic.com/widget/v1/widget.js"
+        strategy="afterInteractive"
+      />
     </div>
   )
 }
