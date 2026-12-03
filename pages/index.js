@@ -21,7 +21,9 @@ export default function Home() {
       <Footer />
 
       <Script id="agentic-widget-config" strategy="afterInteractive">
-        {`window.AgenticWidget = { widgetId: "01a1ee80-1a7e-7490-9ea8-a953a3665218" };`}
+        {`window.AgenticWidget = { widgetId: "01a1ee80-1a7e-7490-9ea8-a953a3665218",
+          apiBaseUrl: "https://agentic-studio.int.gcp.dmm.private.unifonic.com"
+        };`}
       </Script>
       <Script
         src="https://agentic-widget.int.dev.unifonic.com/widget/v1/widget.js"
